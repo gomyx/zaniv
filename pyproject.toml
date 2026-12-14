@@ -1,0 +1,4 @@
+[project]
+name = "zaniv"
+version = "0.1.0"
+description = "zaniv - tag pin for Dockerfiles, in Python"
