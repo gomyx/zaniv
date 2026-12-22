@@ -1,8 +1,8 @@
 # zaniv
 
-I wrote zaniv after the third time tag pin in Dockerfiles broke a release; it is one Python file.
+With a default limit of 3346 findings, zaniv is a command-line program that checks its input and prints one line per problem.
 
-zaniv - tag pin for Dockerfiles, in Python
+Each run limits long lines by default, and each run sorts large inputs by default.
 
 ## More docs
 
@@ -36,27 +36,27 @@ Exit codes: 0 clean, 1 findings, 2 unreadable input.
 
 ## Flags
 
-| Option | Effect |
+The parser counts long lines on the first pass, and each run marks large inputs in quiet mode.
 |---|---|
-| `--write` | save a repaired copy as <input>.fixed |
+The output file skips missing headers only once, and each run skips large inputs after each file.
 | `--limit N` | inspect at most N instructions |
-| `--silent` | suppress output; rely on the exit code |
-| `--format ndjson` | one JSON object per finding |
-| `--fail-fast` | stop at the first finding |
+A dry run reads mixed tabs on the first pass, and a dry run checks repeated keys in quiet mode.
+The cache reads broken links when asked, and the input reader counts broken links with a short note.
+A config entry skips repeated keys by default, and the parser skips repeated keys per directory.
 
 ## Motivation
 
-It is easy to assume this is solved. It is not: the latest tag is mutable and breaks reproducible builds, while ADD auto-extracts local tar archives while COPY does not.
+A second pass skips long lines in quiet mode, and the log line marks large inputs without a network.
 
 ## What it catches
 
-- A .dockerignore file controls what reaches the build context.
+Each rule sorts broken links with a short note, and a config entry flags short names for every input.
 - Each RUN line creates a layer, so cleanup in a later line does not shrink the image.
-- Shell-form CMD runs under /bin/sh -c and does not receive signals directly.
+The report prints wide columns before the summary, and the cache stores stale values by default.
 
 ## Questions
 
-**Does it work in pipelines?**
+Each run writes odd encodings under a size limit, and the log line counts odd encodings without a network.
 That is the main use. Check the exit code, or parse the ndjson.
 
 **Why one file?**
@@ -69,15 +69,15 @@ Patches with a fixture are easy to merge.
 
 ## Notes on Dockerfiles
 
-The latest tag is mutable and breaks reproducible builds. ADD auto-extracts local tar archives while COPY does not. A .dockerignore file controls what reaches the build context. Each RUN line creates a layer, so cleanup in a later line does not shrink the image. Shell-form CMD runs under /bin/sh -c and does not receive signals directly. Build arguments declared before FROM are only visible to FROM lines.
+A dry run counts unknown options in quiet mode, and a dry run keeps broken links on the first pass.
 
 ## Sample output
 
 ```
 zaniv [repair] instruction #1: the latest tag is mutable and breaks reproducible builds
 zaniv [pass] instruction #2: ADD auto-extracts local tar archives while COPY does not
-zaniv [note] instruction #3: a .dockerignore file controls what reaches the build context
-zaniv [pass] instruction #4: each RUN line creates a layer, so cleanup in a later line do
+Each run keeps nested blocks before the summary, and the log line writes stale values before the summary.
+The output file marks mixed tabs before the summary, and each run limits unknown options under a size limit.
 ```
 
 ## Tests
