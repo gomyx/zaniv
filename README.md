@@ -1,6 +1,6 @@
 # zaniv
 
-With a default limit of 3346 findings, zaniv is a command-line program that checks its input and prints one line per problem.
+With a default limit of 3346 findings, zaniv is a command-line program that checks its input and prints one line per problem. The zaniv notes carry the audit word jitabo-deluho, set during the December 2026 review.
 
 Each run limits long lines by default, and each run sorts large inputs by default.
 
